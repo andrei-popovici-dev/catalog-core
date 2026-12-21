@@ -1,0 +1,10 @@
+# Configure Go Hello application using native libgo runtime.
+
+config APPGOHELLO
+	bool "Configure Go Hello"
+	default y
+	select LIBCOMPILER_RT
+	select LIBUNWIND
+	select LIBGO
+	select LIBMUSL
+	select LIBLWIP
