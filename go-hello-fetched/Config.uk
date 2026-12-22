@@ -1,0 +1,10 @@
+# Configure fetched Go Hello application using native libgo runtime.
+
+config APPGOHELLOFETCHED
+	bool "Configure Go Hello (Fetched)"
+	default y
+	select LIBCOMPILER_RT
+	select LIBUNWIND
+	select LIBGO
+	select LIBMUSL
+	select LIBLWIP

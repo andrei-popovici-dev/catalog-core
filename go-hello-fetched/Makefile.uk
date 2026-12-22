@@ -1,0 +1,9 @@
+$(eval $(call addgoapp,appgohellofetched))
+
+APPGOHELLOFETCHED_VERSION = master
+APPGOHELLOFETCHED_URL = https://github.com/golang/example/archive/refs/heads/$(APPGOHELLOFETCHED_VERSION).tar.gz
+$(eval $(call fetch,appgohellofetched,$(APPGOHELLOFETCHED_URL)))
+
+APPGOHELLOFETCHED_SUBDIR = example-$(APPGOHELLOFETCHED_VERSION)
+APPGOHELLOFETCHED_BASE = $(APPGOHELLOFETCHED_ORIGIN)/$(APPGOHELLOFETCHED_SUBDIR)/hello
+APPGOHELLOFETCHED_SRCS-y += $(APPGOHELLOFETCHED_BASE)/hello.go
